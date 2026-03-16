@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project analyzes a telecommunications customer churn dataset using **SQL** to identify patterns and factors contributing to customer churn. The analysis focuses on customer demographics, service usage, revenue impact, and behavioral patterns.
+This project analyzes a customer churn dataset using **SQL** to identify patterns and factors contributing to customer churn. The analysis focuses on customer demographics, service usage, revenue impact, and behavioral patterns.
 
 ## Dataset
 
-* Dataset: **Telco Customer Churn**
+* Dataset: **Customer Churn**
 * Total Records: **7032 customers**
 * Key fields include:
 
@@ -91,7 +91,7 @@ Verify dataset integrity and total customer records.
 customer-churn-sql-analysis
 │
 ├── dataset
-│   └── Telco-Customer-Churn.csv
+│   └── churn.csv
 │
 ├── churn_analysis.sql
 │
